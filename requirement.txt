@@ -1,0 +1,14 @@
+certifi      ==      2026.11.20
+charset-normalizer == 3.5.3
+idna          ==     3.22
+numpy        ==      2.5.5
+pandas         ==    3.1.2
+pip           ==     26.3.1
+py4j           ==    0.10.9.9
+pyspark       ==     4.3.0
+python-dateutil  ==  4.0.0
+requests          == 2.34.2
+SQLAlchemy        == 2.1.10
+typing_extensions == 4.16.0
+tzdata            == 2026.6
+urllib3          ==  2.8.1
